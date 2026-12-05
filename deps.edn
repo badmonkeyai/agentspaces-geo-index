@@ -9,15 +9,15 @@
 {:paths ["src"]
 
  :deps {org.clojure/clojure {:mvn/version "1.11.1"}
-        ai.badmonkey.agentspaces/agentspaces-clj {:mvn/version "0.7.0"}
-        ai.badmonkey.agentspaces/agentspaces-datascript {:mvn/version "0.7.0"}
-        ai.badmonkey.agentspaces/agentspaces-a2ui-geo {:mvn/version "0.7.0"}
+        ai.badmonkey.agentspaces/agentspaces-clj {:mvn/version "0.8.0-SNAPSHOT"}
+        ai.badmonkey.agentspaces/agentspaces-datascript {:mvn/version "0.8.0-SNAPSHOT"}
+        ai.badmonkey.agentspaces/agentspaces-a2ui-geo {:mvn/version "0.8.0-SNAPSHOT"}
         datascript/datascript {:mvn/version "1.8.1"}
         persistent-sorted-set/persistent-sorted-set {:mvn/version "0.3.2"}}
 
  :aliases
  {:test {:extra-paths ["test"]
-         :extra-deps {ai.badmonkey.agentspaces/agentspaces-test-support {:mvn/version "0.7.0"}}
+         :extra-deps {ai.badmonkey.agentspaces/agentspaces-test-support {:mvn/version "0.8.0-SNAPSHOT"}}
          :main-opts ["-e" "(require 'agentspaces.geo.index.run-tests) (agentspaces.geo.index.run-tests/-main)"]}
 
   ;; The release build: clojure -T:build jar | install. See build.clj.
