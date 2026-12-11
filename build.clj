@@ -19,7 +19,7 @@
             [clojure.tools.build.api :as b]))
 
 (def lib 'ai.badmonkey.agentspaces/agentspaces-geo-index)
-(def version "0.8.0-SNAPSHOT")
+(def version "0.8.0")
 (def class-dir "target/classes")
 (def jar-file (format "target/%s-%s.jar" (name lib) version))
 (def basis (delay (b/create-basis {:project "deps.edn"})))
