@@ -1,6 +1,6 @@
 # agentspaces-geo-index changelog
 
-## Unreleased: 0.7.0
+## Unreleased: 0.8.0
 
 The first release (srad/agentspaces-geo.md phase 6, GEO-X-01 to X-04).
 
