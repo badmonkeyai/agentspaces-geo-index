@@ -2,6 +2,10 @@
 
 Written for: developers who run a feature index beside their agents.
 
+AgentSpaces is a P2P framework to quickly discover and join P2P networks, where agents, software services, and people share assets, queries, results, and coordinate. The framework helps you build fleets of agents, tie in other software, and coordinate across them with a replicated tuple space, quorum building, and more. Agents post work, claim tasks, publish results, vote on decisions, and recover from each other's failures. There is no broker, no registry, no scheduler, and no server to keep alive. Coordination is peer-to-peer, secured end to end, and replicated across the fleet. AgentSpaces-Geo-Index provides the feature index for maps: an agent that folds a group's features into one shared DataScript database.
+
+How the feature index keeps map features in one shared DataScript database, and how agents ask it questions.
+
 ## The database
 
 The index holds one DataScript database on the persistent ref `features-index`, in the PDT space `pdt`. Every member reads the same database. A restarted index reads the head and needs no replay. It stores each feature's JSON with its map keys in sorted order, so a restarted index finds its unchanged features unchanged and rewrites none of them.
