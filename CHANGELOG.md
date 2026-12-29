@@ -2,7 +2,7 @@
 
 ## Unreleased: 0.8.0
 
-The first release (srad/agentspaces-geo.md phase 6, GEO-X-01 to X-04).
+The first release.
 
 - **The index.** A group's GeoFeatures are folded into a DataScript database on a persistent ref. The fold upserts changed features, records moved points, retracts what left the space, and prunes positions past the history span.
 - **The query.** A `FeatureQuery` asks by area, kind or prefix, folded text and window of time, a page at a time, with a feature's trail. The agent's card answers it as a remote action, tied to its question by the request id.

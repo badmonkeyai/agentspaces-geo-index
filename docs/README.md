@@ -1,8 +1,6 @@
 # agentspaces-geo-index documents
 
-Written for: anyone who read the README and wants the rest of the story.
-
-The index of this repository's documents, with each one's reader and contents.
+This index lists every agentspaces-geo-index document beyond the README, with the reader each one is for and what it holds.
 
 | Document | Written for | What it holds |
 |---|---|---|

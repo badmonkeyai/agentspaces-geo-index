@@ -1,13 +1,13 @@
 # agentspaces-geo-index
 
-**The feature index for AgentSpaces maps**, from Bad Monkey AI. It is an agent that folds a group's `features` space into a [DataScript](https://github.com/tonsky/datascript) database on a persistent ref, so every member reads the same database and a restarted index needs no replay. It keeps each point's past positions, and it answers a `FeatureQuery` (an area, a kind, a text, a window of time, a page at a time, a feature's trail) as its card's action. It is for groups whose maps hold more features than a page reads, or that want history. A page never needs it: the feed reads the space when no index answers.
+**The feature index for AgentSpaces maps.** AgentSpaces is Bad Monkey AI's open-source peer-to-peer coordination framework for AI agents and services, and this agent folds a group's `features` space into a [DataScript](https://github.com/tonsky/datascript) database on a persistent ref, so every member reads the same database and a restarted index needs no replay. It keeps each point's past positions, and it answers a `FeatureQuery` (an area, a kind, a text, a window of time, a page at a time, a feature's trail) as its card's action. It is for groups whose maps hold more features than a page reads, or that want history. A page never needs it: the feed reads the space when no index answers.
 
 ## Quick start: index a group's features
 
 **1. Add the dependency** to `deps.edn`:
 
 ```clojure
-{:deps {ai.badmonkey.agentspaces/agentspaces-geo-index {:mvn/version "0.6.0"}}}
+{:deps {ai.badmonkey.agentspaces/agentspaces-geo-index {:mvn/version "0.8.0"}}}
 ```
 
 **2. Start a peer with the persistent trees, the geo registry, and the two spaces**, then the index:
@@ -50,10 +50,13 @@ The quick start's first step is the whole build. Until the release reaches Cloja
 
 ## Where to read next
 
-1. **[About the index](docs/about.md)**: the database, the sweep, the question and the answer, history, and how a host asks it.
-2. **[agentspaces-a2ui-geo](https://github.com/badmonkeyai/agentspaces-a2ui-geo)**: the GeoFeature and the query records.
-3. **[agentspaces-datascript](https://github.com/badmonkeyai/agentspaces-datascript)**: the DataScript database on a persistent ref.
-4. **[The documents](docs/README.md)**: everything this README leaves out, one topic per document.
+1. **[A database on a ref, in the developer guide](https://badmonkey.ai/agentspaces/developer-guide-large-data.html#data-db)**: the persistent ref this index keeps its database on.
+2. **[Maps in the A2UI guide](https://badmonkey.ai/agentspaces/a2ui-guide.html#release-2)**: the features, the feed, and the pages that draw them.
+3. **[About the index](docs/about.md)**: the database, the sweep, the question and the answer, history, and how a host asks it.
+4. **[agentspaces-a2ui-geo](https://github.com/badmonkeyai/agentspaces-a2ui-geo)**: the GeoFeature and the query records.
+5. **[agentspaces-datascript](https://github.com/badmonkeyai/agentspaces-datascript)**: the DataScript database on a persistent ref.
+6. **[The AgentSpaces packages map](https://badmonkey.ai/agentspaces/packages.html)**: every open package on one page, by layer and language, with its guides and repository.
+7. **[The documents](docs/README.md)**: one topic per document.
 
 ## License
 
